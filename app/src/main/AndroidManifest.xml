@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="pt.ubi.di.pmd.consultas_medicas" >
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Consultas_Medicas" >
+        <activity
+            android:name=".Email"
+            android:exported="true" />
+        <activity
+            android:name=".Remover_consulta"
+            android:exported="true" />
+        <activity
+            android:name=".Escolher_medico"
+            android:exported="true" />
+        <activity
+            android:name=".adicionar_consulta"
+            android:exported="true" />
+        <activity
+            android:name=".Menu_medico"
+            android:exported="true" />
+        <activity
+            android:name=".Medico_registro_activity"
+            android:exported="true" />
+        <activity
+            android:name=".Medico"
+            android:exported="true" />
+        <activity
+            android:name=".Menu_paciente"
+            android:exported="true" />
+        <activity
+            android:name=".Paciente_registro_activity"
+            android:exported="true" />
+        <activity
+            android:name=".Paciente"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

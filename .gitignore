@@ -1,0 +1,54 @@
+# === Universal ===
+.env
+.env.*
+credentials*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.*
+*.secret
+
+# === Android / Gradle ===
+*.iml
+.gradle/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/
+/build
+/captures
+.externalNativeBuild/
+.cxx/
+local.properties
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# === Java ===
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# === IDEs / OS ===
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Logs / temp ===
+*.log
+*.tmp
+*.temp
+logs/
+.claude/

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient"
+    android:padding="10dp"
+    tools:context=".Paciente">
+
+
+    <ImageView
+        android:id="@+id/Imagem_medico"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:src="@drawable/medico" />
+
+    <EditText
+        android:id="@+id/username_medico_registro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/Imagem_medico"
+        android:hint="Username"
+        android:textSize="20dp" />
+
+    <EditText
+        android:id="@+id/nome_medico_registro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/username_medico_registro"
+        android:layout_marginTop="30dp"
+        android:hint="Nome"
+        android:textSize="20dp" />
+
+    <EditText
+        android:id="@+id/especialidade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/nome_medico_registro"
+        android:layout_marginTop="30dp"
+        android:hint="Especialidade"
+        android:textSize="20dp" />
+
+    <EditText
+        android:id="@+id/password_medico_registro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/especialidade"
+        android:layout_marginTop="30dp"
+        android:hint="Password"
+        android:textSize="20dp" />
+
+
+    <Button
+        android:id="@+id/butao_registrar_medico_registro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/password_medico_registro"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/custmom_button"
+        android:text="Registrar"
+        android:textAllCaps="false"
+        android:textColor="#ffffff"
+        android:textSize="20dp" />
+
+</RelativeLayout>
+

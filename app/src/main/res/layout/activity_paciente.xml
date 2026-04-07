@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient"
+    android:padding="10dp"
+    tools:context=".Paciente">
+
+
+    <ImageView
+        android:id="@+id/Imagem_paciente"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:src="@drawable/paciente" />
+
+    <EditText
+        android:id="@+id/username_paciente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/Imagem_paciente"
+        android:hint="Username"
+        android:textSize="35dp" />
+
+    <EditText
+        android:id="@+id/password_paciente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/username_paciente"
+        android:layout_marginTop="30dp"
+        android:hint="Password"
+        android:textSize="35dp" />
+
+    <Button
+        android:id="@+id/butao_entrar_paciente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/password_paciente"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/custmom_button"
+        android:text="Entrar"
+        android:textAllCaps="false"
+        android:textColor="#ffffff"
+        android:textSize="20dp" />
+
+    <Button
+        android:id="@+id/butao_registrar_paciente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/butao_entrar_paciente"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/custmom_button"
+        android:text="Registrar"
+        android:textAllCaps="false"
+        android:textColor="#ffffff"
+        android:textSize="20dp" />
+
+    <Button
+        android:id="@+id/butao_voltar_paciente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/butao_registrar_paciente"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/custmom_button"
+        android:text="Voltar"
+        android:textAllCaps="false"
+        android:textColor="#ffffff"
+        android:textSize="20dp" />
+
+</RelativeLayout>
+
